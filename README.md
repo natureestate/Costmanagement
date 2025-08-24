@@ -1,6 +1,6 @@
-# 🚀 PrimeReact V10 Components Demo
+# 🏢 Costmanagement - PrimeReact V10 Demo
 
-โปรเจกต์ตัวอย่างการใช้งาน PrimeReact Version 10 พร้อมด้วย Components ครบครัน
+ระบบจัดการต้นทุน (Cost Management System) ที่สร้างด้วย PrimeReact Version 10 พร้อมด้วย Thai Font Support และ Dark/Light Mode Toggle
 
 ## 📋 รายการ Components ที่รวมอยู่
 
@@ -68,8 +68,8 @@
 
 ```bash
 # Clone โปรเจกต์
-git clone <repository-url>
-cd costmanagement
+git clone https://github.com/natureestate/Costmanagement.git
+cd Costmanagement
 
 # ติดตั้ง dependencies
 npm install
